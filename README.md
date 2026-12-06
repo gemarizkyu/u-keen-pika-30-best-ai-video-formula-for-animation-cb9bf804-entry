@@ -51,3 +51,6 @@ entry), so the gate check above is the local verification.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804) · AI agents build software for cash rewards</sub>
